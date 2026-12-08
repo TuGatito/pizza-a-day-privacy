@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Política de privacidad de Pizza a Day. Tus datos se guardan en tu dispositivo; las compras se gestionan con Google Play y RevenueCat."
+    />
+    <title>Política de privacidad · Pizza a Day</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --fondo: #faf7f2;
+        --papel: #fffdf9;
+        --texto: #3d342e;
+        --texto-suave: #6f6259;
+        --borde: #e8ded2;
+        --terracota: #c84a32;
+        --terracota-oscuro: #a63a27;
+        --dorado: #b9852e;
+        --sombra: 0 18px 50px rgba(61, 52, 46, 0.09);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 12% 0%, rgba(200, 74, 50, 0.1), transparent 28rem),
+          radial-gradient(circle at 88% 8%, rgba(185, 133, 46, 0.12), transparent 24rem),
+          var(--fondo);
+        color: var(--texto);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.68;
+        text-rendering: optimizeLegibility;
+      }
+
+      a {
+        color: var(--terracota-oscuro);
+        text-underline-offset: 0.18em;
+      }
+
+      a:hover {
+        color: var(--terracota);
+      }
+
+      .envoltura {
+        width: min(100% - 2rem, 54rem);
+        margin: 0 auto;
+        padding: 3.5rem 0 5rem;
+      }
+
+      .cabecera {
+        margin-bottom: 2rem;
+        padding: clamp(1.5rem, 4vw, 2.6rem);
+        border: 1px solid var(--borde);
+        border-radius: 1.6rem;
+        background: var(--papel);
+        box-shadow: var(--sombra);
+      }
+
+      .marca {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin-bottom: 1.1rem;
+        color: var(--terracota-oscuro);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .marca::before {
+        content: "";
+        width: 0.7rem;
+        height: 0.7rem;
+        border-radius: 999px;
+        background: var(--terracota);
+        box-shadow: 0 0 0 0.3rem rgba(200, 74, 50, 0.14);
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+      }
+
+      h1 {
+        max-width: 18ch;
+        margin: 0 0 0.8rem;
+        font-size: clamp(2.1rem, 6vw, 3.4rem);
+      }
+
+      h2 {
+        margin: 0 0 0.65rem;
+        font-size: clamp(1.3rem, 3vw, 1.65rem);
+      }
+
+      h3 {
+        margin: 1.35rem 0 0.35rem;
+        font-size: 1rem;
+      }
+
+      p {
+        margin: 0.55rem 0;
+      }
+
+      ul {
+        margin: 0.55rem 0;
+        padding-left: 1.25rem;
+      }
+
+      li + li {
+        margin-top: 0.35rem;
+      }
+
+      .fecha {
+        margin: 0;
+        color: var(--texto-suave);
+        font-size: 0.9rem;
+      }
+
+      .idiomas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1.4rem;
+      }
+
+      .idiomas a {
+        padding: 0.45rem 0.8rem;
+        border: 1px solid var(--borde);
+        border-radius: 999px;
+        background: #fff;
+        font-size: 0.82rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .aviso {
+        margin: 1.2rem 0 0;
+        padding: 0.9rem 1rem;
+        border-left: 0.22rem solid var(--dorado);
+        border-radius: 0.3rem 0.8rem 0.8rem 0.3rem;
+        background: #fff8e8;
+        color: #5d4827;
+        font-size: 0.92rem;
+      }
+
+      .documento {
+        padding: clamp(1.5rem, 4vw, 2.8rem);
+        border: 1px solid var(--borde);
+        border-radius: 1.6rem;
+        background: var(--papel);
+        box-shadow: var(--sombra);
+      }
+
+      .documento + .documento {
+        margin-top: 2rem;
+      }
+
+      section + section {
+        margin-top: 1.7rem;
+        padding-top: 1.45rem;
+        border-top: 1px solid var(--borde);
+      }
+
+      .contacto {
+        padding: 1rem 1.1rem;
+        border: 1px solid var(--borde);
+        border-radius: 1rem;
+        background: #fff;
+      }
+
+      .pie {
+        margin-top: 2rem;
+        color: var(--texto-suave);
+        font-size: 0.82rem;
+        text-align: center;
+      }
+
+      code {
+        padding: 0.1rem 0.3rem;
+        border-radius: 0.3rem;
+        background: #f2ebe2;
+        font-size: 0.88em;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .envoltura {
+          width: 100%;
+          padding: 0;
+        }
+
+        .cabecera,
+        .documento {
+          border: 0;
+          box-shadow: none;
+        }
+
+        .idiomas {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="envoltura">
+      <header class="cabecera">
+        <div class="marca">Pizza a Day</div>
+        <h1>Política de privacidad</h1>
+        <p class="fecha">Última actualización: 8 de diciembre de 2026 · Vigente desde: 8 de diciembre de 2026</p>
+        <p class="aviso">
+          Resumen: Pizza a Day guarda tus pizzas, tareas, diario y notas de voz en tu dispositivo. No necesitas crear una
+          cuenta. Las compras del complemento Plus se procesan con Google Play y RevenueCat.
+        </p>
+        <nav class="idiomas" aria-label="Idiomas de la política">
+          <a href="#es" lang="es">Español</a>
+          <a href="#en" lang="en">English</a>
+        </nav>
+      </header>
+
+      <article class="documento" id="es" lang="es">
+        <section>
+          <h2>1. Quién es el responsable</h2>
+          <p>
+            Pizza a Day es una aplicación desarrollada por <strong>TuGatito</strong>, desarrollador independiente. Para
+            cualquier pregunta sobre esta política o sobre tus datos, escribe a
+            <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a>.
+          </p>
+          <p>
+            Esta política se aplica a la aplicación Android <code>com.tugatito.pizzaaday</code> y a esta página web.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Qué datos guarda la app</h2>
+          <p>
+            La app está diseñada para funcionar de forma local. No hay una cuenta de Pizza a Day ni un servidor propio
+            donde se suban tus pizzas o tu diario. En tu dispositivo se pueden guardar:
+          </p>
+          <ul>
+            <li>Tus pizzas diarias, rebanadas, tareas, estados de ánimo, niveles de energía y fechas de cierre.</li>
+            <li>Las entradas del diario: emoción principal, intensidad, reflexiones y textos que escribas.</li>
+            <li>Las notas de voz que decidas grabar y el audio asociado a una entrada del diario.</li>
+            <li>Tus preferencias: idioma, tema, tipografía, sonido, vibración, recordatorios y ajustes de privacidad.</li>
+            <li>El PIN de la fachada, guardado como un hash criptográfico, no como texto legible.</li>
+            <li>Evaluaciones de impacto semanales y el historial necesario para mostrarte tus estadísticas.</li>
+          </ul>
+          <p>
+            Estos datos se guardan en el almacenamiento local de la app (IndexedDB y, si hiciera falta, un almacenamiento
+            de respaldo local). No se envían a TuGatito.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Micrófono y notas de voz</h2>
+          <p>
+            La app solo accede al micrófono cuando pulsas el botón de grabación. El audio se guarda en tu dispositivo y
+            se asocia a la entrada del diario que elijas. No se sube a ningún servidor. Puedes rechazar el permiso del
+            micrófono y seguir usando el resto de la app; también puedes revocarlo desde los ajustes de Android.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Notificaciones</h2>
+          <p>
+            Los recordatorios son notificaciones locales programadas por la app en tu dispositivo. No se envían desde un
+            servidor de notificaciones. Puedes desactivarlos en los ajustes de Pizza a Day o en los ajustes de Android.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Copias de seguridad y exportaciones</h2>
+          <p>
+            Puedes exportar una copia de seguridad en formato cifrado o en JSON abierto. La copia cifrada usa una
+            contraseña que eliges tú. El JSON abierto no está cifrado y puede ser leído por cualquier persona que tenga
+            acceso al archivo. Tú decides dónde guardarlo o compartirlo; TuGatito no recibe esa copia. Si restauras una
+            copia, los datos se escriben en el almacenamiento local de la app.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Compras y complemento Plus</h2>
+          <p>
+            El complemento <strong>Pizza a Day Plus</strong> es una compra única que desbloquea funciones adicionales. El
+            pago se realiza a través de <strong>Google Play</strong>. Para validar la compra, restaurarla en otro
+            dispositivo o gestionar su estado, utilizamos <strong>RevenueCat</strong>.
+          </p>
+          <p>En relación con las compras, Google Play y RevenueCat pueden tratar:</p>
+          <ul>
+            <li>El identificador del producto y el historial o estado de la compra.</li>
+            <li>El token de compra, el identificador de la transacción y la información necesaria para validarla.</li>
+            <li>Un identificador de usuario de la app y datos técnicos del dispositivo o de la app necesarios para la compra.</li>
+          </ul>
+          <p>
+            TuGatito no recibe ni almacena los datos de tu tarjeta. Google Play y RevenueCat aplican sus propias políticas
+            de privacidad. Puedes consultarlas en
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google</a> y
+            <a href="https://www.revenuecat.com/privacy/" rel="noopener noreferrer">RevenueCat</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Analítica, publicidad y venta de datos</h2>
+          <p>
+            La app no incluye publicidad ni herramientas propias de analítica de uso. No vendemos tus datos personales ni
+            los compartimos con anunciantes. Solo se comparte con Google Play y RevenueCat lo necesario para procesar,
+            validar y restaurar la compra del complemento Plus, o cuando la ley lo exija.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Conservación y eliminación</h2>
+          <p>
+            Los datos locales permanecen en tu dispositivo hasta que los borres, borres los datos de la app o la
+            desinstales. Las copias que hayas exportado quedan bajo tu control. Google Play y RevenueCat conservan la
+            información de compras según sus propios plazos y obligaciones legales. Para ejercer tus derechos sobre esos
+            registros, puedes contactar con ellos o escribirnos y te ayudaremos a localizar la vía adecuada.
+          </p>
+        </section>
+
+        <section>
+          <h2>9. Seguridad</h2>
+          <p>
+            El PIN se guarda con un hash PBKDF2 y las copias cifradas usan AES-GCM con una clave derivada de tu
+            contraseña. Aun así, ningún sistema es completamente infalible. Te recomendamos proteger tu dispositivo con
+            un bloqueo de pantalla, usar una contraseña de respaldo que no reutilices y guardar las copias en un lugar
+            seguro.
+          </p>
+        </section>
+
+        <section>
+          <h2>10. Menores de edad</h2>
+          <p>
+            Pizza a Day no está dirigida a menores de 13 años y no recopilamos conscientemente datos personales de
+            menores. Si crees que un menor ha proporcionado datos, escríbenos para que podamos ayudarte a eliminarlos.
+          </p>
+        </section>
+
+        <section>
+          <h2>11. Tus derechos</h2>
+          <p>
+            Puedes acceder a tus datos desde la propia app, corregirlos, exportarlos o eliminarlos borrando los datos
+            locales o desinstalando la aplicación. También puedes escribir a
+            <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a> para plantear cualquier duda o solicitud.
+            Si resides en el Espacio Económico Europeo, el Reino Unido, Suiza, Brasil, Japón, Corea del Sur u otra
+            jurisdicción con derechos específicos, conservas los derechos que te reconozca tu ley.
+          </p>
+        </section>
+
+        <section>
+          <h2>12. Esta página y GitHub Pages</h2>
+          <p>
+            Esta política se publica mediante GitHub Pages. GitHub puede registrar datos técnicos de acceso, como la
+            dirección IP o el agente del navegador, de acuerdo con su propia política de privacidad. Esta página no usa
+            cookies propias ni fuentes externas.
+          </p>
+        </section>
+
+        <section>
+          <h2>13. Cambios en esta política</h2>
+          <p>
+            Podemos actualizar esta política para reflejar cambios en la app o en la ley. Publicaremos la versión vigente
+            en esta misma dirección e indicaremos la fecha de actualización. Si el cambio es importante, intentaremos
+            avisarte dentro de la app.
+          </p>
+        </section>
+
+        <section>
+          <h2>14. Contacto</h2>
+          <div class="contacto">
+            <p><strong>Responsable:</strong> TuGatito</p>
+            <p><strong>Correo:</strong> <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a></p>
+            <p><strong>Producto:</strong> Pizza a Day · <code>com.tugatito.pizzaaday</code></p>
+          </div>
+        </section>
+      </article>
+
+      <article class="documento" id="en" lang="en">
+        <section>
+          <h2>1. Who is responsible</h2>
+          <p>
+            Pizza a Day is developed by <strong>TuGatito</strong>, an independent developer. For any question about this
+            policy or your data, email
+            <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a>.
+          </p>
+          <p>This policy applies to the Android app <code>com.tugatito.pizzaaday</code> and this website.</p>
+        </section>
+
+        <section>
+          <h2>2. What the app stores</h2>
+          <p>
+            Pizza a Day is designed to work locally. There is no Pizza a Day account and no TuGatito server where your
+            pizzas or journal are uploaded. Your device may store:
+          </p>
+          <ul>
+            <li>Daily pizzas, slices, tasks, moods, energy levels and closing dates.</li>
+            <li>Journal entries: main emotion, intensity, reflections and any text you write.</li>
+            <li>Voice notes you choose to record and the audio linked to a journal entry.</li>
+            <li>Preferences: language, theme, font, sound, vibration, reminders and privacy settings.</li>
+            <li>The facade PIN, stored as a cryptographic hash rather than readable text.</li>
+            <li>Weekly impact evaluations and the history needed to show your statistics.</li>
+          </ul>
+          <p>
+            This data is stored in the app's local storage (IndexedDB and, if needed, local fallback storage). It is not
+            sent to TuGatito.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Microphone and voice notes</h2>
+          <p>
+            The app accesses the microphone only when you press the record button. Audio is stored on your device and
+            linked to the journal entry you choose. It is not uploaded to a server. You may deny microphone permission and
+            keep using the rest of the app, and you can revoke it in Android settings.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Notifications</h2>
+          <p>
+            Reminders are local notifications scheduled by the app on your device. They are not sent from a notification
+            server. You can disable them in Pizza a Day or in Android settings.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Backups and exports</h2>
+          <p>
+            You can export a backup in encrypted format or as open JSON. Encrypted backups use a password you choose. Open
+            JSON is not encrypted and can be read by anyone with access to the file. You decide where to save or share it;
+            TuGatito does not receive that copy. If you restore a backup, the data is written to the app's local storage.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Purchases and the Plus add-on</h2>
+          <p>
+            <strong>Pizza a Day Plus</strong> is a one-time purchase that unlocks additional features. Payment is handled
+            by <strong>Google Play</strong>. We use <strong>RevenueCat</strong> to validate the purchase, restore it on
+            another device and manage its status.
+          </p>
+          <p>For purchases, Google Play and RevenueCat may process:</p>
+          <ul>
+            <li>The product identifier and the purchase history or status.</li>
+            <li>The purchase token, transaction identifier and information needed for validation.</li>
+            <li>An app user identifier and technical device or app data needed for the purchase.</li>
+          </ul>
+          <p>
+            TuGatito does not receive or store your card details. Google Play and RevenueCat apply their own privacy
+            policies. You can read them at
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google</a> and
+            <a href="https://www.revenuecat.com/privacy/" rel="noopener noreferrer">RevenueCat</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Analytics, advertising and sale of data</h2>
+          <p>
+            The app does not include advertising or its own usage analytics. We do not sell your personal data or share it
+            with advertisers. We share only what is necessary with Google Play and RevenueCat to process, validate and
+            restore the Plus purchase, or when required by law.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Retention and deletion</h2>
+          <p>
+            Local data remains on your device until you delete it, clear the app's data or uninstall the app. Backups you
+            export remain under your control. Google Play and RevenueCat retain purchase information under their own
+            retention periods and legal obligations. To exercise your rights over those records, you can contact them or
+            write to us and we will help you find the right route.
+          </p>
+        </section>
+
+        <section>
+          <h2>9. Security</h2>
+          <p>
+            The PIN is stored using a PBKDF2 hash, and encrypted backups use AES-GCM with a key derived from your password.
+            No system is completely infallible. We recommend protecting your device with a screen lock, using a backup
+            password you do not reuse and keeping backup files in a safe place.
+          </p>
+        </section>
+
+        <section>
+          <h2>10. Children</h2>
+          <p>
+            Pizza a Day is not directed to children under 13, and we do not knowingly collect personal data from
+            children. If you believe a child has provided data, contact us so we can help delete it.
+          </p>
+        </section>
+
+        <section>
+          <h2>11. Your rights</h2>
+          <p>
+            You can access your data in the app, correct it, export it or delete it by clearing local data or uninstalling
+            the app. You can also email
+            <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a> with any question or request. If you live
+            in the European Economic Area, the United Kingdom, Switzerland, Brazil, Japan, South Korea or another
+            jurisdiction with specific rights, you keep the rights granted by your law.
+          </p>
+        </section>
+
+        <section>
+          <h2>12. This page and GitHub Pages</h2>
+          <p>
+            This policy is published through GitHub Pages. GitHub may log technical access data such as IP address or
+            browser user agent under its own privacy policy. This page does not use its own cookies or external fonts.
+          </p>
+        </section>
+
+        <section>
+          <h2>13. Changes to this policy</h2>
+          <p>
+            We may update this policy to reflect changes in the app or the law. We will publish the current version at this
+            same address and show the update date. If the change is important, we will try to notify you in the app.
+          </p>
+        </section>
+
+        <section>
+          <h2>14. Contact</h2>
+          <div class="contacto">
+            <p><strong>Controller:</strong> TuGatito</p>
+            <p><strong>Email:</strong> <a href="mailto:brianbaston39@gmail.com">brianbaston39@gmail.com</a></p>
+            <p><strong>Product:</strong> Pizza a Day · <code>com.tugatito.pizzaaday</code></p>
+          </div>
+        </section>
+      </article>
+
+      <p class="pie">Pizza a Day · Política de privacidad / Privacy policy · 2026</p>
+    </main>
+  </body>
+</html>
